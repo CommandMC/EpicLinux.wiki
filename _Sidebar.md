@@ -1,4 +1,5 @@
 * [Home](https://github.com/CommandMC/EpicLinux/wiki)
+* [Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * Workarounds
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
