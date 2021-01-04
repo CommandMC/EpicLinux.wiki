@@ -1,6 +1,6 @@
 * [Home](https://github.com/CommandMC/EpicLinux/wiki)
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * Workarounds
-  * [Elite Dangerous}(https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
+  * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
 * Not working
   * Civilization VI
