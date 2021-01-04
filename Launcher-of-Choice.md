@@ -1,6 +1,6 @@
 While the Epic Games Launcher works through wine, it has a lot of issues and does not work through Proton at all. Because of that, we recommend (and all further wiki articles assume you are) using [Legendary](https://github.com/derrod/legendary).
 
-### Wine/Proton management
+### Wine/Proton version management
 Legendary uses a config file located at `~/.config/legendary/config.ini` to configure what runner to use. Create a new entry for the game you wish to configure like so:
 ```ini
 [AppName]
