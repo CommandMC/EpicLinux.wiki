@@ -3,5 +3,6 @@
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * Workarounds
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
+  * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
 * Not working
   * Civilization VI
