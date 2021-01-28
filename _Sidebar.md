@@ -4,5 +4,6 @@
 * Workarounds
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
+  * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE)
 * Not working
   * Civilization VI
