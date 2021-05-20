@@ -1,4 +1,8 @@
-Elite Dangerous itself works fine on Linux, the Launcher is a little more problematic though. It crashes...
+**Testers needed:** Previously, the ED Launcher crashed once you'd try to link your Epic account with Frontier. Since this game has improved quite a lot compatibility-wise, please test if this is still the case.
+
+Elite Dangerous requires you to create a `Elite Dangerous Launcher_evidencehere` folder inside `$WINEPREFIX/drive_c/users/$USER/Local Settings/Application Data/`. Without it, the launcher won't start up.
+
+Other than that, ED itself works fine on Linux, the Launcher is a little more problematic though. It crashes...
  * on launch
  * when selecting a game
  * when launching a game
