@@ -1,9 +1,14 @@
-Elite Dangerous requires a custom Wine Mono version (which can be downloaded from [redmcg/wine-mono](https://github.com/redmcg/wine-mono/releases/)) and one-time usage of a Windows VM/PC.
+Elite Dangerous itself works fine on Linux, the Launcher is a little more problematic though. It crashes...
+ * on launch
+ * when selecting a game
+ * when launching a game
+ * when it feels like it
 
-First, try launching the game once with Proton and a Prefix set. This will create necessary directorys and fail with `The entry point method could not be loaded...`
+These crashes get more frequent after installing DXVK for... reasons.
 
-Once you have the custom Mono version, open your Terminal Emulator, set the `STEAM_COMPAT_DATA_PATH` variable to your Proton prefix (using `export` to set variables) and set `WINEPREFIX` to `$STEAM_COMPAT_DATA_PATH/pfx` (the `pfx` folder inside your Proton prefix, which is your wine prefix)
-
-Lastly, navigate to your Proton installation (by default in `/home/$USER/.steam/steam/steamapps/common`), into the `dist` folder, `bin` folder and then start `wine64` with the arguments `msiexec /i /path/to/your/wine-mono-5.1.1.2_ED-x86.msi`. A one-liner for all of that, assuming you have Proton 5.13 stored inside your default steam folder and the latest wine-mono is in your Downloads folder, would be `/home/$USER/.steam/steam/steamapps/common/Proton 5.13/dist/bin/wine64 msiexec /i /home/$USER/Downloads/wine-mono-5.1.1.2_ED-x86.msi`
-
-This is how far you're able to get inside Linux. Now, you'll have to switch to your Windows PC/VM and link your Epic Games Account with your Frontier account, as trying to do that on Linux crashes the launcher. Once your account is linked, pressing "Play" on the launcher works just fine and the game runs (and quite well might I add)
+Thus, we'd recommed to skip the launcher. This can be done by adding
+```ini
+[9c203b6ed35846e8a4a9ff1e314f6593]
+start_params = /autorun /ed /autoquit
+```
+to your Legendary config file. `/ed` can be substituted with `/edh` (to launch ED: Horizons) or `/eda` (to launch ED: Arena).
