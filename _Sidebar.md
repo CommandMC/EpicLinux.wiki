@@ -3,6 +3,7 @@
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * Workarounds
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
+  * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
