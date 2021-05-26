@@ -4,6 +4,7 @@
 * Workarounds
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
+  * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
