@@ -2,7 +2,7 @@
 
 GTA V requires the use of [GloriousEggroll's version of Wine included in Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/releases/latest) (download and extract to anywhere, you'll need it later) instead of the default Wine/Lutris Wine. Installing [DXVK](https://github.com/doitsujin/dxvk/releases/latest) (also download and extract) is also **_very much_** recommended, as otherwise the game will, frankly, run and look like dogshit.
 
-To start, create your Wineprefix directory (any directory, anywhere, just gotta know where it is) and open up your Legendary config file (by default at `/home/$USER/.config/legendary/config.ini`). Add the following (replacing the paths to Proton-GE and your prefix location):
+To start, create your Wineprefix directory (any directory, anywhere, just gotta know where it is) and open up a Terminal **inside it**. Run `export WINEPREFIX=$PWD` to set your Wine prefix to the current directory. Next, open up your Legendary config file (by default at `/home/$USER/.config/legendary/config.ini`). Add the following (replacing the paths to Proton-GE and your prefix location):
 ```ini
 [9d2d0eb64d5c44529cece33fe2a46482]
 wine_executable = /path/to/Proton-6.9-GE-1/files/bin/wine64
