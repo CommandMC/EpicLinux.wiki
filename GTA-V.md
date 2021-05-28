@@ -1,6 +1,6 @@
 **Testers needed:** GTA V on Linux is... _fun_. These workarounds will probably constantly change, and the only way to verify them is to try them out! So please do so if you have the time
 
-GTA V requires the use of [GloriousEggroll's version of Wine included in Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/releases/latest) (download and extract to anywhere, you'll need it later) instead of the default Wine/Lutris Wine. Installing [DXVK](https://github.com/doitsujin/dxvk/releases/latest) (also download and extract) is also **_very much_** recommended, as otherwise the game will, frankly, run and look like dogshit. Using a virtual desktop is also recommended at first, to avoid the resolution changes the game does when ran for the first time
+GTA V requires the use of [GloriousEggroll's version of Wine included in Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/releases/latest) (download and extract to anywhere, you'll need it later) instead of the default Wine/Lutris Wine. Installing [DXVK](https://github.com/doitsujin/dxvk/releases/latest) (also download and extract) is also **_very much_** recommended, as otherwise the game will, frankly, run and look like dogshit.
 
 To start, create your Wineprefix directory (any directory, anywhere, just gotta know where it is) and open up your Legendary config file (by default at `/home/$USER/.config/legendary/config.ini`). Add the following (replacing the paths to Proton-GE and your prefix location):
 ```ini
