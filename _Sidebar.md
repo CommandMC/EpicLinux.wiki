@@ -2,6 +2,7 @@
 * [Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * Workarounds
+  * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
