@@ -8,10 +8,10 @@ Legendary uses a config file located at `~/.config/legendary/config.ini` to conf
 [AppName]
 ; options for AppName
 ```
-then add options below. Both the `wine_exec` and `wrapper` keys can be used to configure what runner to use, with the `wrapper` option requiring the `no_wine` key also set to true:
+then add options below. Both the `wine_executable` and `wrapper` keys can be used to configure how Legendary runs games:
 ```ini
 [AppName]
-wine_exec = /path/to/wine
+wine_executable = /path/to/wine
 ```
 OR
 ```ini
