@@ -11,6 +11,7 @@
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
+  * [Overcooked 2](https://github.com/CommandMC/EpicLinux/wiki/Overcooked-2)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
 * Not working
