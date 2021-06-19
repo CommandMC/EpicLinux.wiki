@@ -1,0 +1,1 @@
+Overcooked 2 requires the use of [Virtual desktop](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations#3-try-the-virtual-desktop-feature), as it loses focus and doesn't let you get past the title screen otherwise
