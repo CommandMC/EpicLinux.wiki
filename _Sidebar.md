@@ -5,7 +5,9 @@
   * 3 out of 10, EP 1: "Welcome To Shovelworks"
   * Control
   * Frostpunk
+  * Horizon Chase Turbo
   * Rocket League
+  * Sonic Mania
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
