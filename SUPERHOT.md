@@ -1,0 +1,1 @@
+Superhot's Launcher does not work on Linux. Luckily, you can bypass it by renaming `SH.exe` to `SUPERHOT.exe` and `SH_DATA` to `SUPERHOT_DATA` in the game install directory, which makes Legendary launch the game directly.
