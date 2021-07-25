@@ -10,7 +10,7 @@ wine_executable = /path/to/Proton-6.9-GE-1/files/bin/wine64
 [9d2d0eb64d5c44529cece33fe2a46482.env]
 WINEPREFIX = /path/to/prefix
 ```
-In the same Terminal you ran the `export WINEPREFIX=$PWD` command in, now run `/path/to/dxvk-1.8.1/setup_dxvk.sh install` to install DXVK into that Wineprefix (again replacing the path with your own).
+In the same Terminal you ran the `export WINEPREFIX=$PWD` command in, now run `/path/to/dxvk-1.9/setup_dxvk.sh install` to install DXVK into that Wineprefix (again replacing the path with your own).
 
 And now, you can actually launch the game (run `legendary launch 9d2d0eb64d5c44529cece33fe2a46482` now). A Rockstar Games Launcher install window will pop up, please select your desired language there and click continue a few times after that. Once the Launcher finishes installing, you will get a "Unable to launch game, please verify your game data" message. **This is normal behavior**, just click "Ok" and launch the game again.  
-Once you launch it now, you'll get a login screen. Log in to your Rockstar Account, say no to the "Scanning for already installed games" message and close the launcher once you're on the game list. Then, launch the game one more time and it should just start.
+Once you launch it now, you'll get a login screen. Log in to your Rockstar Account, say no to the "Scanning for already installed games" message and close the launcher once you're on the game list (since it'll not detect that the game is on your account the first time it's launched). Then, launch the game one more time and it should just start.
