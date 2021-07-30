@@ -1,0 +1,1 @@
+Train Sim World 2 requires downloading and installing [VC_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe) and [DXVK](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations#2-install-dxvk)
