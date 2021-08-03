@@ -8,6 +8,8 @@
   * Horizon Chase Turbo
   * Rocket League
   * Sonic Mania
+  * Satisfactory
+  * Hades
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
