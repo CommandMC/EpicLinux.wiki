@@ -5,11 +5,11 @@
   * 3 out of 10, EP 1: "Welcome To Shovelworks"
   * Control
   * Frostpunk
+  * Hades
   * Horizon Chase Turbo
   * Rocket League
-  * Sonic Mania
   * Satisfactory
-  * Hades
+  * Sonic Mania
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
@@ -17,9 +17,9 @@
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
   * [Overcooked 2](https://github.com/CommandMC/EpicLinux/wiki/Overcooked-2)
+  * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
-  * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
 * Not working
   * Civilization VI
