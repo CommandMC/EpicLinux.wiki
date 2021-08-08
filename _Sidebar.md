@@ -3,6 +3,7 @@
 * [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
 * It just works™ (with DXVK)
   * 3 out of 10, EP 1: "Welcome To Shovelworks"
+  * Civilization VI
   * Control
   * Frostpunk
   * Hades
@@ -10,7 +11,6 @@
   * Rocket League
   * Satisfactory
   * Sonic Mania
-  * Civilization VI
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
