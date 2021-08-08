@@ -16,7 +16,6 @@
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
-* Not working
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
   * [Minit](https://github.com/CommandMC/EpicLinux/wiki/Minit)
   * [Overcooked 2](https://github.com/CommandMC/EpicLinux/wiki/Overcooked-2)
@@ -24,3 +23,4 @@
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
+* Not working
