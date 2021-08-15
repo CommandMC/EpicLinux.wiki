@@ -8,6 +8,7 @@
   * Frostpunk
   * Hades
   * Horizon Chase Turbo
+  * Rebel Galaxy
   * Rocket League
   * Satisfactory
   * Sonic Mania
