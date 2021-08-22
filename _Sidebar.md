@@ -25,4 +25,5 @@
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
+  * [Void Bastards](https://github.com/CommandMC/EpicLinux/wiki/Void-Bastards)
 * Not working
