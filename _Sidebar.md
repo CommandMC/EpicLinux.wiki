@@ -12,6 +12,7 @@
   * Rocket League
   * Satisfactory
   * Sonic Mania
+  * Yooka-Laylee
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
