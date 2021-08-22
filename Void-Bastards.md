@@ -1,0 +1,2 @@
+Void Bastards works almost flawlessly. Issues only arise when Alt-Tabbing out of the game, at which point the sound turns off and mouse capturing does not work anymore.  
+This can be fixed by enabling [Virtual desktop](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations#3-try-the-virtual-desktop-feature)
