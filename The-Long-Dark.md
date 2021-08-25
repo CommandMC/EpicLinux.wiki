@@ -1,0 +1,2 @@
+The Long Dark has some video playback issues and a few graphical effects are missing.  
+Both of these issues can be fixed by using [Wine-GE](https://github.com/GloriousEggroll/wine-ge-custom/releases/latest).
