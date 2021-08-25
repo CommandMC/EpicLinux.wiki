@@ -26,6 +26,7 @@
   * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
+  * [The Long Dark](https://github.com/CommandMC/EpicLinux/wiki/The-Long-Dark)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
   * [Void Bastards](https://github.com/CommandMC/EpicLinux/wiki/Void-Bastards)
 * Not working
