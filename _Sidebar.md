@@ -17,6 +17,7 @@
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
+  * [Europa Universalis 4](https://github.com/CommandMC/EpicLinux/wiki/Europa-Universalis-4)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
