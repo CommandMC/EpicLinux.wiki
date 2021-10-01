@@ -5,10 +5,12 @@ The easiest way to install d3dcompiler_47 is to run the following commands after
 ```sh
 export WINEPREFIX=/path/to/wineprefix/here/
 
-# Download d3dcompiler dlls
-curl -L https://github.com/CommandMC/EpicLinux/raw/main/d3dcompiler.zip -o d3dcompiler.zip
-# Unzip the file and put the dlls into the right location
-unzip -o d3dcompiler.zip -d $WINEPREFIX/drive_c/windows
-# Delete the zip file since we don't need it anymore
-rm d3dcompiler.zip
+# Download d3dcompiler dlls and extract them to the right folder
+curl -L https://github.com/CommandMC/EpicLinux/raw/main/d3dcompiler_47/d3dcompiler_47.zip -o d3dcompiler_47.zip
+unzip -o d3dcompiler_47.zip -d $WINEPREFIX/drive_c/windows
+rm d3dcompiler_47.zip
+# Add the DLL to Wine's DLLOverrides
+curl -L https://github.com/CommandMC/EpicLinux/raw/main/d3dcompiler_47/override.reg -o override.reg
+wine regedit override.reg
+rm override.reg
 ```
