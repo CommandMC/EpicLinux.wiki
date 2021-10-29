@@ -7,9 +7,58 @@ Wine translates (=/= emulates) Windows system calls to Linux ones, making Window
 The easiest way to use Wine is to launch it using your Terminal. `wine WindowsProgram.exe` is enough to run a Windows program, but you might not want to do that straight away because...
 
 ### Wine Prefixes?
-A Wine prefix (or Wine Bottle) essentially contains a virtual Windows filesystem. The default Wine prefix is located at `~/.wine`. Every program you use/install will see this folder (or, more specifically, the `drive_c` subfolder) as their C: drive, and will have access to every other program installed in that Prefix.
+A Wine prefix (or Wine Bottle) essentially contains a virtual Windows filesystem:  
+<img src="https://i.imgur.com/StPunWa.png" />  
+The default Wine prefix is located at `~/.wine`. Every program you use/install will see this folder (or, more specifically, the `drive_c` subfolder) as their C: drive, and will have access to every other program installed in that Prefix.
 
-Now, you can set your Wine prefix location by setting the `WINEPREFIX` environment variable to any existing folder (using `export WINEPREFIX=/path/to/folder` on the Terminal for example). Afterwards, run `wineboot --init` (or just `wineboot -i` for short) to create a new prefix in that directory. A window saying something along the lines of `The Wine configuration in /path/to/folder is being updated, please wait…` will pop up. Wait until that window closes **+ another 15-20 seconds** (just to make sure every Wine process quits), and ta-da, your Wine prefix is ready.
+Now, you can set your Wine prefix location by setting the `WINEPREFIX` environment variable to any existing folder (using `export WINEPREFIX=/path/to/folder` on the Terminal for example). Afterwards, run `wineboot --init && wineserver --wait` (or just `wineboot -i && wineserver -w` for short) to create a new prefix in that directory. Once `wineserver` quits (which you can see by being able to type in commands into the terminal again), your Wineprefix in the specified folder is ready.
 
 ### Using different Wine Prefixes
-Once you have created a prefix using the procedure described above, you can use it by simple setting `WINEPREFIX` to that directory again. Running any program using Wine will now run it inside that prefix. This is useful for games with requirements like .NET or VCRuntime, as installing those on the default prefix might in turn break other games.
+Once you have created a prefix using the procedure described above, you can use it by simple setting `WINEPREFIX` to that directory again. Running any program using Wine will now run it inside that prefix. This is useful for games with requirements like .NET or VCRuntime, as installing those on the default prefix might in turn break other games.  
+As an example, [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V) basically requires DXVK. On the other hand, [Into the Breach](https://github.com/CommandMC/EpicLinux/wiki/Into-the-Breach) does not work with DXVK. See the problem here? You'll have to have at least 2 Prefixes, one with DXVK installed and one without.  
+And the process is the same with other Games & Requirements. In the interest of time, I'll not list everything here, but you get the gist of it.
+
+Another scenario where using different Wineprefixes is important is when you're using...
+
+### Different Wine Versions
+Different Wine versions, in short, do different things to a Prefix. For example, here's a screenshot of `winecfg` on a default `wine` Prefix and a Prefix created by [Wine-GE](https://github.com/GloriousEggroll/wine-ge-custom):  
+<img src="https://i.imgur.com/TSp062j.png" />
+<img src="https://i.imgur.com/vASMdfg.png" />  
+As you can see, `wine-ge` has a few more changes added there. These changes might help games to run, but they might also cause issues. Thus, I'd suggest to first try running your game with default Wine, and only trying Wine-GE if something isn't working.
+
+#### Using different Wine versions
+This largely depends on the Wine version in question, so as an example I'll use [Wine-GE](https://github.com/GloriousEggroll/wine-ge-custom):
+1. Download the latest release  
+   Go to [the releases tab](https://github.com/GloriousEggroll/wine-ge-custom/releases), then *look at the top version*. If it has a suffix (for example `-LoL`), it's a specific release for one game (in this case League of Legends) and is not meant for anything other than that.  
+   Here's a screenshot of the releases page. The green releases are "good":  
+   <img src="https://i.imgur.com/4Mq0DJM.png" width=20% />  
+   Expand the "Assets" dropdown menu, and click the file with a ".tar.xz" file extension.
+2. Extract the version  
+   Once downloaded, you'll have to place the version *somewhere*. I'd recommend an easy-to-find location like `~/Wine/Versions/`. The folder should then look like this:  
+   <img src="https://i.imgur.com/6OhOrNy.png" />  
+3. Using the version  
+   This will depend on the launcher you're using. If you're using Heroic, I'd recommend [creating a symlink](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/#creating-symlinks-to-a-directory) from `~/.config/heroic/tools/wine` to `~/Wine/Versions` or wherever you keep your Wine versions (you might have to first delete the `~/.config/heroic/tools/wine` folder if it exists). That way, any version you add to the folder will automatically show up in Heroic.  
+   
+   If you aren't using a launcher (you just launch games from the terminal directly), the easiest way is to set the `PATH` variable. As you may know, `PATH` is what the Shell looks at to find out where to search for programs. So if you type in something like `wine`, the shell will search through the folders listed in `PATH`, and execute the first thing it finds. So to now override the wine version we're using, we just add a folder to `PATH`: `export PATH=$HOME/Wine/Versions/Wine-GE/bin:$PATH` would be one possible command (of course replace the wine version path as you need).  
+   It's important to place this folder at the *start* of PATH, since otherwise the shell will still find the "normal" Wine binary before finding our custom one.
+
+### DXVK / vkd3d-proton
+Aka "Hey my games run like shit with Wine"
+
+Alright, where to start here...  
+Most games use some sort of graphics API to render. A lot of games use Microsoft's own implementation, Direct3D. This API is however only available on Windows. To combat this, Wine created their own translation layer called WineD3D. While it *works*, it's nowhere near perfect. Better suited alternatives are DXVK (for D3D9 to D3D11 games) and vkd3d-proton (for D3D12 games).  
+The Heroic launcher features an option to automatically install and update DXVK and VKD3D. If you are not using Heroic, here are install instructions for the Terminal:
+1. Download the thing you want to install
+   For DXVK, navigate to [their Releases page](https://github.com/doitsujin/dxvk/releases/latest) and download the .tar.gz file  
+   For vkd3d-proton, navigate to [their Releases page](https://github.com/HansKristian-Work/vkd3d-proton/releases/latest) and download the .tar.zst file
+2. Open up a Terminal and set your `WINEPREFIX` & if necessary, `PATH`
+   This works the same way as shown above in the "If you aren't using a launcher" section of Wine Version management
+3. Extract the file you downloaded, and navigate to the folder in the Terminal
+4. Run `./setup_dxvk.sh install` or `./setup_vkd3d_proton.sh install` to install
+
+### Proton?
+**Don't**. Proton is not designed to be ran outside of Steam. When launched by Steam, it runs with a special container that bundles exactly the right libraries together to make it work. If not, this container doesn't exist. It may work, it may not. [See this post on GE's Discord for additional info](https://i.imgur.com/xcGRePc.png)  
+Other than that:  
+(1) Proton provides very little log output, meaning if something doesn't work, you have no clue what to do to make it work.  
+(2) Proton's prefix creation works differently, and is also designed to only be done inside Steam.  
+(3) Proton's prefixes are structured completely differently to regular Wineprefixes. Your save data and any other settings you changed in the Prefix will be removed/reset.  
