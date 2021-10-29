@@ -48,10 +48,10 @@ Aka "Hey my games run like shit with Wine"
 Alright, where to start here...  
 Most games use some sort of graphics API to render. A lot of games use Microsoft's own implementation, Direct3D. This API is however only available on Windows. To combat this, Wine created their own translation layer called WineD3D. While it *works*, it's nowhere near perfect. Better suited alternatives are DXVK (for D3D9 to D3D11 games) and vkd3d-proton (for D3D12 games).  
 The Heroic launcher features an option to automatically install and update DXVK and VKD3D. If you are not using Heroic, here are install instructions for the Terminal:
-1. Download the thing you want to install
+1. Download the thing you want to install  
    For DXVK, navigate to [their Releases page](https://github.com/doitsujin/dxvk/releases/latest) and download the .tar.gz file  
    For vkd3d-proton, navigate to [their Releases page](https://github.com/HansKristian-Work/vkd3d-proton/releases/latest) and download the .tar.zst file
-2. Open up a Terminal and set your `WINEPREFIX` & if necessary, `PATH`
+2. Open up a Terminal and set your `WINEPREFIX` & if necessary, `PATH`  
    This works the same way as shown above in the "If you aren't using a launcher" section of Wine Version management
 3. Extract the file you downloaded, and navigate to the folder in the Terminal
 4. Run `./setup_dxvk.sh install` or `./setup_vkd3d_proton.sh install` to install
