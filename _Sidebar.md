@@ -6,6 +6,7 @@
   * Ark: Survival Evolved
   * Civilization VI
   * Control
+  * DARQ
   * Frostpunk
   * Hades
   * Horizon Chase Turbo
