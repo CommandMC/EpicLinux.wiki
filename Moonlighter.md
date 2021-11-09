@@ -14,11 +14,11 @@ Configuring Legendary to use Wine-GE is explained in detail in other pages (GTA 
 
 ### vc_redist
 Run the following commands in a terminal (again replace paths):
-```
+```sh
 export PATH=/path/to/wine-ge/bin/:$PATH
 export WINEPREFIX=/path/to/prefix
 
-curl -L https://aka.ms/vs/16/release/vc_redist.x64.exe -O vc_redist.x64.exe
+curl -L https://aka.ms/vs/16/release/vc_redist.x64.exe -o vc_redist.x64.exe
 wine vc_redist.x64.exe /quiet
 wineserver -w
 rm vc_redist.x64.exe
