@@ -5,7 +5,7 @@ Once downloaded, extract the contents to `~/.config/heroic/tools/wine/`. The fol
 
 ### Create a new Wineprefix for the game  
 A Wineprefix is sort-of like a small Windows installation. Depending on the game you want to run, you might need special programs installed, which in turn could break other games. This is why I'd recommend to create a seperate Wineprefix for any game that doesn't work with default settings (like this one).  
-1. Create a new folder, ideally in a location that is easy to remember (I usually prefer `~/Wine/Prefixes/`). This will be a central spot for all your Wineprefix.
+1. Create a new folder, ideally in a location that is easy to remember (I use `~/Wine/Prefixes/`). This will be a central spot for all your Wineprefixes.
 2. Create a folder inside your central folder. The name is again up to you, I prefer `gta-v`
 3. Open up a Terminal, and run the following command:  
    `export WINEPREFIX=$HOME/Wine/Prefixes/gta-v` (adjust this path if you changed them in steps 0 and 1)  
