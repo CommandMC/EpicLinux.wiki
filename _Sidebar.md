@@ -17,6 +17,7 @@
   * Yooka-Laylee
 * Workarounds
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
+  * [Borderlands 2](https://github.com/CommandMC/EpicLinux/wiki/Borderlands-2)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Europa Universalis 4](https://github.com/CommandMC/EpicLinux/wiki/Europa-Universalis-4)
