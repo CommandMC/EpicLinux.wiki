@@ -16,6 +16,7 @@
   * Sonic Mania
   * Yooka-Laylee
 * Workarounds
+  * [20XX](https://github.com/CommandMC/EpicLinux/wiki/20XX)
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Borderlands 2](https://github.com/CommandMC/EpicLinux/wiki/Borderlands-2)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
