@@ -11,7 +11,7 @@
   * Hades
   * Horizon Chase Turbo
   * Rebel Galaxy
-  * Rocket League
+  * [Rocket League](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League)
   * Satisfactory
   * Sonic Mania
   * Yooka-Laylee
@@ -31,6 +31,7 @@
   * [PC Building Simulator](https://github.com/CommandMC/EpicLinux/wiki/PC-Building-Simulator)
   * [Overcooked 2](https://github.com/CommandMC/EpicLinux/wiki/Overcooked-2)
   * [Q.U.B.E 2](https://github.com/CommandMC/EpicLinux/wiki/QUBE-2)
+  * [Rocket League: BakkesMod](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League:-BakkesMod)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
   * [The Long Dark](https://github.com/CommandMC/EpicLinux/wiki/The-Long-Dark)
