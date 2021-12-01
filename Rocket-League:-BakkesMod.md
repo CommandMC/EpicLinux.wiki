@@ -6,7 +6,7 @@ Shorter steps here, for an in-depth explanation see for example the [GTA V page]
 1. Download the latest non-game specific release from [here](https://github.com/GloriousEggroll/wine-ge-custom/releases) and extract it to a place you can remember  
 2. Open up a Terminal
 3. Set your WINEPREFIX variable, for example like this `export WINEPREFIX=~/Wine/Prefixes/rocket-league`  
-4. Set your PATH variable to have the "bin" folder of WineGE at the start, for example like this: `export PATH=/path/to/wine-ge-6.21-1-x86_64/bin/:$PATH`.  
+4. Set your PATH variable to have the "bin" folder of Wine-GE at the start, for example like this: `export PATH=/path/to/wine-ge-6.21-1-x86_64/bin/:$PATH`.  
    Running `wine --version` should now return `wine-4.11...` (don't worry, you're not actually using 4.11)
 5. Run `wine /path/to/BakkesModSetup.exe` and go through the setup.
 6. Disable the Safe Mode by going to the Menu Bar -> "Settings" -> "Enable safe mode".  
