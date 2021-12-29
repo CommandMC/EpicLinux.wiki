@@ -10,6 +10,7 @@
   * Frostpunk
   * Hades
   * Horizon Chase Turbo
+  * Moving Out
   * Rebel Galaxy
   * [Rocket League](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League)
   * Satisfactory
