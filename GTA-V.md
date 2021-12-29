@@ -4,7 +4,7 @@ Note: A guide with more focus on the Heroic Games Launcher is available [here](h
 
 GTA V requires the use of [GloriousEggroll's version of Wine](https://github.com/GloriousEggroll/wine-ge-custom/releases/latest) (download and extract to anywhere, you'll need it later) instead of the default Wine/Lutris Wine. Installing [DXVK](https://github.com/doitsujin/dxvk/releases/latest) (also download and extract) is also **_very much_** recommended, as otherwise the game will, frankly, run and look like dogshit.
 
-To start, create your Wineprefix directory (any directory, anywhere, just gotta know where it is) and open up a Terminal **inside it**. Run `export WINEPREFIX=$PWD` to set your Wine prefix to the current directory, then run `/path/to/wine-ge-6.14-x86_64/bin/wineboot -i && /path/to/wine-ge-6.14-x86_64/bin/wineserver --wait` to initialize the Prefix & wait for init to finish. Next, open up your Legendary config file (by default at `/home/$USER/.config/legendary/config.ini`). Add the following (replacing the paths to Proton-GE and your prefix location):
+To start, create your Wineprefix directory (any directory, anywhere, just gotta know where it is) and open up a Terminal **inside it**. Run `export WINEPREFIX=$PWD` to set your Wine prefix to the current directory, then run `/path/to/wine-ge-6.14-x86_64/bin/wineboot -i && /path/to/wine-ge-6.14-x86_64/bin/wineserver --wait` to initialize the Prefix & wait for init to finish. Next, open up your Legendary config file (by default at `/home/$USER/.config/legendary/config.ini`). Add the following (replacing the paths to Wine-GE and your prefix location):
 ```ini
 [9d2d0eb64d5c44529cece33fe2a46482]
 wine_executable = /path/to/wine-ge-6.14-x86_64/bin/wine64
