@@ -15,6 +15,7 @@
   * [Rocket League](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League)
   * Satisfactory
   * Sonic Mania
+  * Tomb Raider 2013
   * Yooka-Laylee
 * Workarounds
   * [20XX](https://github.com/CommandMC/EpicLinux/wiki/20XX)
