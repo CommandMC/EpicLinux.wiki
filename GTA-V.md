@@ -14,5 +14,9 @@ WINEPREFIX = /path/to/prefix
 ```
 In the same Terminal you ran the `export WINEPREFIX=$PWD` command in, now run `/path/to/dxvk-1.9/setup_dxvk.sh install` to install DXVK into that Wineprefix (again replacing the path with your own).
 
-And now, you can actually launch the game (run `legendary launch 9d2d0eb64d5c44529cece33fe2a46482` now). A Rockstar Games Launcher install window will pop up, please select your desired language there and click continue a few times after that. Once the Launcher finishes installing, you will get a "Unable to launch game, please verify your game data" message. **This is normal behavior**, just click "Ok" and launch the game again.  
-Once you launch it now, you'll get a login screen. Log in to your Rockstar Account, say no to the "Scanning for already installed games" message and close the launcher once you're on the game list (since it'll not detect that the game is on your account the first time it's launched). Then, launch the game one more time and it should just start.
+And now, you can actually launch the game (run `legendary launch 9d2d0eb64d5c44529cece33fe2a46482` now). A Rockstar Games Launcher install window will pop up, please select your desired language there and click continue a few times after that.  
+
+**Important:** When using a Wine-GE version above 6.21 (7.x), the first time you run the installer, it'll freeze and eat up your RAM until either your PC or just it crashes. When you're on the "Preparing to install" screen, kill the launcher installer (On KDE, you can press Ctrl + Alt + Esc & then click the window to kill it, not sure if a similar combination exists for other DEs).  
+After you close it, the "original" installer will continue installing DirectX and VCruntime. Once that's done, you'll get the same "Unable to launch game, please verify your game data" message. Click OK there, then launch the game again. This time the Launcher will install with no issues.
+
+You should now be on a login screen. Log in to your Rockstar Account, say no to the "Scanning for already installed games" message and close the launcher once you're on the game list (since it'll not detect that the game is on your account the first time it's launched). Then, launch the game one more time and it should just start.
