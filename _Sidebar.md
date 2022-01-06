@@ -37,6 +37,7 @@
   * [Rocket League: BakkesMod](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League:-BakkesMod)
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
+  * [Super Meat Boy](https://github.com/CommandMC/EpicLinux/wiki/Super-Meat-Boy)
   * [The Long Dark](https://github.com/CommandMC/EpicLinux/wiki/The-Long-Dark)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
   * [Void Bastards](https://github.com/CommandMC/EpicLinux/wiki/Void-Bastards)
