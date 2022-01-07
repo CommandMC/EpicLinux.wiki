@@ -13,14 +13,17 @@
   * Horizon Chase Turbo
   * Moving Out
   * Rebel Galaxy
+  * Rise of the Tomb Raider: 20 Year Celebration
   * [Rocket League](https://github.com/CommandMC/EpicLinux/wiki/Rocket-League)
   * Satisfactory
+  * Shadow of the Tomb Raider: Definitive Edition 
   * Sonic Mania
-  * Tomb Raider 2013
+  * Tomb Raider 2013 (GOTY)
   * Yooka-Laylee
 * Workarounds
   * [20XX](https://github.com/CommandMC/EpicLinux/wiki/20XX)
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
+  * [Borderlands: The Pre-Sequel](https://github.com/CommandMC/EpicLinux/wiki/Borderlands:-The-Pre-Sequel)
   * [Borderlands 2](https://github.com/CommandMC/EpicLinux/wiki/Borderlands-2)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
@@ -38,8 +41,10 @@
   * [Subnautica](https://github.com/CommandMC/EpicLinux/wiki/Subnautica)
   * [SUPERHOT](https://github.com/CommandMC/EpicLinux/wiki/SUPERHOT)
   * [Super Meat Boy](https://github.com/CommandMC/EpicLinux/wiki/Super-Meat-Boy)
+  * [Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure](https://github.com/CommandMC/EpicLinux/wiki/Tiny-Tina's-Assault-on-Dragon-Keep:-A-Wonderlands-One-shot-Adventure)
   * [The Long Dark](https://github.com/CommandMC/EpicLinux/wiki/The-Long-Dark)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
   * [Void Bastards](https://github.com/CommandMC/EpicLinux/wiki/Void-Bastards)
 * Not working
+  * Fortnite
   * The Escapists (1)
