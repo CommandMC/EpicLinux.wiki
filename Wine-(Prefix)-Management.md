@@ -33,13 +33,19 @@ This largely depends on the Wine version in question, so as an example I'll use 
    Here's a screenshot of the releases page. The green releases are "good":  
    <img src="https://i.imgur.com/4Mq0DJM.png" width=20% />  
    Expand the "Assets" dropdown menu, and click the file with a ".tar.xz" file extension.
-2. Extract the version  
-   Once downloaded, you'll have to place the version *somewhere*. I'd recommend an easy-to-find location like `~/Wine/Versions/`. The folder should then look like this:  
-   <img src="https://i.imgur.com/6OhOrNy.png" />  
-3. Using the version  
-   This will depend on the launcher you're using. If you're using Heroic, I'd recommend [creating a symlink](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/#creating-symlinks-to-a-directory) from `~/.config/heroic/tools/wine` to `~/Wine/Versions` or wherever you keep your Wine versions (you might have to first delete the `~/.config/heroic/tools/wine` folder if it exists). That way, any version you add to the folder will automatically show up in Heroic.  
+2. Extracting and using the version  
+   This will depend on the launcher you're using.  
    
-   If you aren't using a launcher (you just launch games from the terminal directly), the easiest way is to set the `PATH` variable. As you may know, `PATH` is what the Shell looks at to find out where to search for programs. So if you type in something like `wine`, the shell will search through the folders listed in `PATH`, and execute the first thing it finds. So to now override the wine version we're using, we just add a folder to `PATH`: `export PATH=$HOME/Wine/Versions/Wine-GE/bin:$PATH` would be one possible command (of course replace the wine version path as you need).  
+   If you're using Heroic, [extract the archive to any one of the folders listed here](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-To:-Wine-and-Proton#where-does-heroic-search-for-wine-and-proton-versions). After that, you can [select it in the settings](https://i.imgur.com/5LuomWU.png)  
+   
+   Legendary does not need a specific folder, the only requirement there is to know where you extracted the archive to. Extract the archive and add the following to your Legendary configuration file:
+   ```ini
+   [AppName]
+   wine_executable = /path/to/wine-ge-X.X-x86_64/bin/wine
+   ```
+   (Replacing the "AppName" with the app name of the game and the path with the actual path of course)
+   
+   If you aren't using a launcher (you just launch games from the terminal directly), the easiest way is to set the `PATH` variable. As you may know, `PATH` is what the shell looks at to find out where to search for programs. So if you type in something like `wine`, the shell will search through the folders listed in `PATH`, and execute the first thing it finds. So to now override the wine version we're using, we just add a folder to `PATH`: `export PATH=$HOME/Wine/Versions/Wine-GE/bin:$PATH` would be one possible command (of course replace the wine version path as you need).  
    It's important to place this folder at the *start* of PATH, since otherwise the shell will still find the "normal" Wine binary before finding our custom one.
 
 ### DXVK / vkd3d-proton
