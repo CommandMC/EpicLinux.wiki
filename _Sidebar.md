@@ -11,6 +11,7 @@
   * Frostpunk
   * Hades
   * Horizon Chase Turbo
+  * Loop Hero
   * Moving Out
   * Rebel Galaxy
   * Rise of the Tomb Raider: 20 Year Celebration
