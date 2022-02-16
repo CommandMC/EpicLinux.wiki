@@ -1,7 +1,5 @@
-Celeste requires d3dcompiler_47 and [DXVK](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations#2-install-dxvk) to be installed.
+Celeste requires d3dcompiler_47. The easiest way to install it is to run the following commands (modify the first line to point to your Wineprefix):
 
-### d3dcompiler_47
-The easiest way to install d3dcompiler_47 is to run the following commands after installing DXVK (modify the first command to point to your Wineprefix):
 ```sh
 export WINEPREFIX=/path/to/wineprefix/here
 
