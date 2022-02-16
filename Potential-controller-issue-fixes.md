@@ -12,4 +12,4 @@ This should be enough to get most games working. If your controller still does n
 - `dinput`
 - `dinput8`
 
-If this does not help either, it would mean that the game you're trying to play does not support your controller. You might be able to get around this by using `xboxdrv`, see [the relevant section on the ArchWiki](https://wiki.archlinux.org/title/Gamepad#Mimic_Xbox_360_controller_with_other_controllers)
+If this does not help either, it would mean that the game you're trying to play does not support your controller. You might be able to get around this by using `xboxdrv`, see [the relevant section on the ArchWiki](https://wiki.archlinux.org/title/Gamepad#Mimic_Xbox_360_controller_with_other_controllers) (you can also follow this Wiki when not using an Arch-based distribution)
