@@ -9,4 +9,4 @@ start_params = /gldevice:OpenGL
 [Salt.env]
 FNA3D_FORCE_DRIVER = OpenGL
 ```
-Additionally, you can also use `Vulkan` instead of `OpenGL` if your GPU supports it
+Note: Although the `Vulkan` driver appears to work at first glance, it crashes after entering a level and waiting a bit
