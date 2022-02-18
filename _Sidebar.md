@@ -26,6 +26,7 @@
   * [Among Us](https://github.com/CommandMC/EpicLinux/wiki/Among-Us)
   * [Borderlands: The Pre-Sequel](https://github.com/CommandMC/EpicLinux/wiki/Borderlands:-The-Pre-Sequel)
   * [Borderlands 2](https://github.com/CommandMC/EpicLinux/wiki/Borderlands-2)
+  * [Brothers - A Tale of Two Sons](https://github.com/CommandMC/EpicLinux/wiki/Brothers:-A-Tale-of-Two-Sons)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Europa Universalis 4](https://github.com/CommandMC/EpicLinux/wiki/Europa-Universalis-4)
