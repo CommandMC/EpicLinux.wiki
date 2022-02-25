@@ -1,7 +1,8 @@
-* [Home](https://github.com/CommandMC/EpicLinux/wiki)
-* [Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)
-* [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
-* [Potential controller issue fixes](https://github.com/CommandMC/EpicLinux/wiki/Potential-controller-issue-fixes)
+[Home](https://github.com/CommandMC/EpicLinux/wiki)
+[Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)
+[Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
+[Potential controller issue fixes](https://github.com/CommandMC/EpicLinux/wiki/Potential-controller-issue-fixes)
+[Wine (Prefix) Management](https://github.com/CommandMC/EpicLinux/wiki/Wine-(Prefix)-Management)
 * It just works™ (with DXVK)
   * 3 out of 10, EP 1: "Welcome To Shovelworks"
   * Ark: Survival Evolved
@@ -28,6 +29,7 @@
   * [Borderlands 2](https://github.com/CommandMC/EpicLinux/wiki/Borderlands-2)
   * [Brothers - A Tale of Two Sons](https://github.com/CommandMC/EpicLinux/wiki/Brothers:-A-Tale-of-Two-Sons)
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
+  * [Cris Tales](https://github.com/CommandMC/EpicLinux/wiki/Cris-Tales)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
   * [Europa Universalis 4](https://github.com/CommandMC/EpicLinux/wiki/Europa-Universalis-4)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
