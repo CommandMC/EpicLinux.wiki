@@ -1,8 +1,10 @@
-[Home](https://github.com/CommandMC/EpicLinux/wiki)  
-[Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)  
-[Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)  
-[Potential controller issue fixes](https://github.com/CommandMC/EpicLinux/wiki/Potential-controller-issue-fixes)  
-[Wine (Prefix) Management](https://github.com/CommandMC/EpicLinux/wiki/Wine-(Prefix)-Management)  
+* [Home](https://github.com/CommandMC/EpicLinux/wiki)
+* [Launcher of choice](https://github.com/CommandMC/EpicLinux/wiki/Launcher-of-Choice)
+* [Fixes for common issues and Recommendations](https://github.com/CommandMC/EpicLinux/wiki/Fixes-for-common-issues-and-Recommendations)
+* [Potential controller issue fixes](https://github.com/CommandMC/EpicLinux/wiki/Potential-controller-issue-fixes)
+* [Wine (Prefix) Management](https://github.com/CommandMC/EpicLinux/wiki/Wine-(Prefix)-Management)
+
+Game compatibility list:
 * It just works™ (with DXVK)
   * 3 out of 10, EP 1: "Welcome To Shovelworks"
   * Ark: Survival Evolved
