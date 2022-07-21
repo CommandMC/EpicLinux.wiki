@@ -1,4 +1,4 @@
-Super Meat Boy requires d3dcompiler_47 and XACT. The easiest way to install it is to run the following commands (modify the first line to point to your Wineprefix):
+Super Meat Boy requires d3dcompiler_47 and XACT. The easiest way to install those is to run the following commands (modify the first line to point to your Wineprefix):
 ```sh
 export WINEPREFIX=/path/to/wineprefix/here/
 
