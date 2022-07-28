@@ -33,6 +33,7 @@ Game compatibility list:
   * [Celeste](https://github.com/CommandMC/EpicLinux/wiki/Celeste)
   * [Cris Tales](https://github.com/CommandMC/EpicLinux/wiki/Cris-Tales)
   * [Elite Dangerous](https://github.com/CommandMC/EpicLinux/wiki/Elite-Dangerous)
+  * [EOS Overlay](https://github.com/CommandMC/EpicLinux/wiki/EOS-Overlay)
   * [Europa Universalis 4](https://github.com/CommandMC/EpicLinux/wiki/Europa-Universalis-4)
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
