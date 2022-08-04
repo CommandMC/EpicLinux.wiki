@@ -51,6 +51,7 @@ Game compatibility list:
   * [Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure](https://github.com/CommandMC/EpicLinux/wiki/Tiny-Tina's-Assault-on-Dragon-Keep:-A-Wonderlands-One-shot-Adventure)
   * [The Long Dark](https://github.com/CommandMC/EpicLinux/wiki/The-Long-Dark)
   * [Train Sim World 2](https://github.com/CommandMC/EpicLinux/wiki/Train-Sim-World-2)
+  * [Unrailed](https://github.com/CommandMC/EpicLinux/wiki/Unrailed)
   * [Void Bastards](https://github.com/CommandMC/EpicLinux/wiki/Void-Bastards)
 * Not working
   * Fortnite
