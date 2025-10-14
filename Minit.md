@@ -1,1 +1,0 @@
-Minit, curiously enough, runs really bad with DXVK installed. Create a new prefix and *don't* install DXVK.
