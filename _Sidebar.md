@@ -38,8 +38,6 @@ Game compatibility list:
   * [Football Manager 2020](https://github.com/CommandMC/EpicLinux/wiki/Football-Manager-2020)
   * [GTA V](https://github.com/CommandMC/EpicLinux/wiki/GTA-V)
   * [HOB](https://github.com/CommandMC/EpicLinux/wiki/HOB)
-  * [Into The Breach](https://github.com/CommandMC/EpicLinux/wiki/Into-the-Breach)
-  * [Minit](https://github.com/CommandMC/EpicLinux/wiki/Minit)
   * [Moonlighter](https://github.com/CommandMC/EpicLinux/wiki/Moonlighter)
   * [PC Building Simulator](https://github.com/CommandMC/EpicLinux/wiki/PC-Building-Simulator)
   * [Overcooked 2](https://github.com/CommandMC/EpicLinux/wiki/Overcooked-2)
